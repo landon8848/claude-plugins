@@ -1,0 +1,15 @@
+{
+  "name": "landon8848",
+  "owner": {
+    "name": "landon8848"
+  },
+  "description": "Claude Code plugins by landon8848.",
+  "plugins": [
+    {
+      "name": "skill-scout",
+      "source": "./plugins/skill-scout",
+      "description": "Finds recurring Claude Code workflows worth turning into skills, from the transcripts Claude Code already writes.",
+      "version": "0.1.0"
+    }
+  ]
+}
